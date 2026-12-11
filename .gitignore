@@ -1,0 +1,16 @@
+# 构建产物
+/memctl
+/dist/
+*.test
+*.out
+
+# 本地凭证与配置（config.json 含 endpoint 与 token，永不入库）
+config.json
+*.pem
+*.token
+.sa/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
